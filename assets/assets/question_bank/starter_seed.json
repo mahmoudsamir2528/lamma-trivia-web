@@ -5582,33 +5582,6 @@
   "source": "curated_batch1"
  },
  {
-  "id": "history_civilization-b1-004",
-  "category_id": "history_civilization",
-  "sub_category": "islamic_history",
-  "question_type": "multiple_choice",
-  "difficulty": "easy",
-  "question_text": "من أول الخلفاء الراشدين بعد وفاة النبي محمد؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "عمر بن الخطاب",
-   "أبو بكر الصديق",
-   "عثمان بن عفان",
-   "علي بن أبي طالب"
-  ],
-  "correct_option_index": 1,
-  "explanation": "تولى أبو بكر الصديق الخلافة عام 632 ميلادية وكان أول الخلفاء الراشدين.",
-  "tags": [
-   "caliphate"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_batch1"
- },
- {
   "id": "history_civilization-b1-005",
   "category_id": "history_civilization",
   "sub_category": "islamic_history",
@@ -9378,33 +9351,6 @@
   "explanation": "رسم ليوناردو دا فينشي لوحة الموناليزا في عصر النهضة.",
   "tags": [
    "art"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_batch1"
- },
- {
-  "id": "general_knowledge-b1-026",
-  "category_id": "general_knowledge",
-  "sub_category": "inventions",
-  "question_type": "multiple_choice",
-  "difficulty": "medium",
-  "question_text": "من قاد أول هبوط بشري على سطح القمر؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "نيل أرمسترونغ",
-   "يوري غاغارين",
-   "باز ألدرين",
-   "مايكل كولينز"
-  ],
-  "correct_option_index": 0,
-  "explanation": "كان نيل أرمسترونغ أول إنسان يمشي على سطح القمر عام 1969.",
-  "tags": [
-   "space"
   ],
   "quality_score": 0.85,
   "times_shown": 0,
@@ -52694,33 +52640,6 @@
   "source": "curated_wave2"
  },
  {
-  "id": "islamic_culture-w2-156",
-  "category_id": "islamic_culture",
-  "sub_category": "history_civilization",
-  "question_type": "multiple_choice",
-  "difficulty": "easy",
-  "question_text": "من صاحب «المقدمة» المشهورة في علم الاجتماع والتاريخ؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "ابن خلدون",
-   "ابن بطوطة",
-   "الطبري",
-   "المسعودي"
-  ],
-  "correct_option_index": 0,
-  "explanation": "ابن خلدون صاحب المقدمة.",
-  "tags": [
-   "history_civilization"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave2"
- },
- {
   "id": "islamic_culture-w2-157",
   "category_id": "islamic_culture",
   "sub_category": "history_civilization",
@@ -59402,33 +59321,6 @@
   "tags": [
    "children",
    "folk_tales"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave2"
- },
- {
-  "id": "science_tech-w2-001",
-  "category_id": "science_tech",
-  "sub_category": "human_body",
-  "question_type": "multiple_choice",
-  "difficulty": "easy",
-  "question_text": "ما أكبر عضو في جسم الإنسان من حيث المساحة؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "الكبد",
-   "القلب",
-   "الجلد",
-   "الرئتان"
-  ],
-  "correct_option_index": 2,
-  "explanation": "الجلد هو أكبر أعضاء الجسم ويغطي سطحه بالكامل تقريبًا.",
-  "tags": [
-   "human_body"
   ],
   "quality_score": 0.85,
   "times_shown": 0,
@@ -83984,13 +83876,13 @@
   "clue_asset_path": null,
   "emoji_sequence": null,
   "options": [
-   "خبز قمح مخمر",
+   "خبز بلدي مخمر مجفف",
    "خبز ذرة رقيق",
    "فطير بالسمن",
    "رقاق ناشف"
   ],
   "correct_option_index": 0,
-  "explanation": "يُعجن الملدن بخميرة بلدية ويشتهر في صعيد مصر.",
+  "explanation": "الملدن خبز بلدي مخمر بخميرة بلدية يُخبز ثم يُجفف أو يُحمص ليُحفظ، وقد يُخلط دقيقه من القمح والذرة.",
   "tags": [
    "bread_pastries",
    "food_heritage"
@@ -89024,13 +88916,13 @@
   "clue_asset_path": null,
   "emoji_sequence": null,
   "options": [
-   "الزجاج",
+   "الزجّاج",
    "الفخاري",
-   "النحاس",
-   "اللباد"
+   "النحّاس",
+   "اللبّاد"
   ],
   "correct_option_index": 2,
-  "explanation": "النحاس حرفي يصنع الأواني النحاسية ويصلحها.",
+  "explanation": "النحّاس حرفي يصنع الأواني النحاسية ويصلحها.",
   "tags": [
    "crafts",
    "copper"
@@ -89520,13 +89412,13 @@
   "clue_asset_path": null,
   "emoji_sequence": null,
   "options": [
-   "اللباد",
-   "الغزال",
+   "اللبّاد",
+   "الغزّال",
    "النساج",
    "الحلاج"
   ],
   "correct_option_index": 0,
-  "explanation": "اللباد يضغط ألياف الصوف بالماء والحرارة لصنع اللباد.",
+  "explanation": "اللبّاد يضغط ألياف الصوف بالماء والحرارة لصنع اللباد.",
   "tags": [
    "crafts",
    "felt"
@@ -97163,33 +97055,6 @@
   ],
   "correct_option_index": 0,
   "explanation": "استخدم الأنباط الآرامية لغة مكتوبة رغم أنهم تحدثوا العربية.",
-  "tags": [
-   "levant_iraq_yemen_ancient"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave3"
- },
- {
-  "id": "history_civilization-w3-038",
-  "category_id": "history_civilization",
-  "sub_category": "levant_iraq_yemen_ancient",
-  "question_type": "multiple_choice",
-  "difficulty": "easy",
-  "question_text": "في أي بلد حالي تقع مدينة البتراء الأثرية؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "سوريا",
-   "لبنان",
-   "الأردن",
-   "العراق"
-  ],
-  "correct_option_index": 2,
-  "explanation": "تقع البتراء في جنوب الأردن الحالي.",
   "tags": [
    "levant_iraq_yemen_ancient"
   ],
@@ -110714,34 +110579,6 @@
   "source": "curated_wave3"
  },
  {
-  "id": "literature_proverbs-w3-140",
-  "category_id": "literature_proverbs",
-  "sub_category": "arab_theatre",
-  "question_type": "multiple_choice",
-  "difficulty": "medium",
-  "question_text": "من الملقبة بسيدة المسرح العربي؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "أمينة رزق",
-   "سميحة أيوب",
-   "سناء جميل",
-   "محسنة توفيق"
-  ],
-  "correct_option_index": 1,
-  "explanation": "سميحة أيوب من أعلام المسرح المصري والعربي.",
-  "tags": [
-   "theatre",
-   "arab_theatre"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave3"
- },
- {
   "id": "literature_proverbs-w3-141",
   "category_id": "literature_proverbs",
   "sub_category": "arab_theatre",
@@ -110841,34 +110678,6 @@
   ],
   "correct_option_index": 1,
   "explanation": "«المحطة» من المسرحيات الغنائية للأخوين رحباني مع فيروز.",
-  "tags": [
-   "theatre",
-   "arab_theatre"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave3"
- },
- {
-  "id": "literature_proverbs-w3-145",
-  "category_id": "literature_proverbs",
-  "sub_category": "arab_theatre",
-  "question_type": "multiple_choice",
-  "difficulty": "medium",
-  "question_text": "من مؤلف مسرحية «بالنسبة لبكرا شو؟»؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "منصور الرحباني",
-   "زياد الرحباني",
-   "عاصي الرحباني",
-   "روجيه عساف"
-  ],
-  "correct_option_index": 1,
-  "explanation": "مسرحية ساخرة مشهورة لزياد الرحباني.",
   "tags": [
    "theatre",
    "arab_theatre"
@@ -111617,34 +111426,6 @@
   ],
   "correct_option_index": 0,
   "explanation": "رحلة ابن بطوطة من أشهر كتب الرحلات في التراث.",
-  "tags": [
-   "classics",
-   "heritage_books"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave3"
- },
- {
-  "id": "literature_proverbs-w3-173",
-  "category_id": "literature_proverbs",
-  "sub_category": "heritage_books",
-  "question_type": "multiple_choice",
-  "difficulty": "hard",
-  "question_text": "من مؤلف كتاب «معجم البلدان»؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "الإدريسي",
-   "ياقوت الحموي",
-   "ابن خرداذبه",
-   "القلقشندي"
-  ],
-  "correct_option_index": 1,
-  "explanation": "معجم جغرافي تاريخي مشهور لياقوت الحموي.",
   "tags": [
    "classics",
    "heritage_books"
@@ -113721,33 +113502,6 @@
   "source": "curated_wave3"
  },
  {
-  "id": "science_tech-w3-026",
-  "category_id": "science_tech",
-  "sub_category": "strange_animals_behavior",
-  "question_type": "multiple_choice",
-  "difficulty": "easy",
-  "question_text": "أي حيوان يستطيع تغيير لون جلده بدرجة لافتة؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "الحرباء",
-   "السلحفاة",
-   "الكنغر",
-   "القنفذ"
-  ],
-  "correct_option_index": 0,
-  "explanation": "تغير الحرباء لونها بتحريك صبغات في خلايا جلدها.",
-  "tags": [
-   "strange_animals_behavior"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave3"
- },
- {
   "id": "science_tech-w3-027",
   "category_id": "science_tech",
   "sub_category": "strange_animals_behavior",
@@ -114353,33 +114107,6 @@
   "explanation": "يتحمل ضفدع الخشب تجمدًا جزئيًا بفضل مواد واقية كالغلوكوز في أنسجته.",
   "tags": [
    "strange_animals_behavior"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave3"
- },
- {
-  "id": "science_tech-w3-051",
-  "category_id": "science_tech",
-  "sub_category": "oceans_marine_life",
-  "question_type": "multiple_choice",
-  "difficulty": "easy",
-  "question_text": "ما أكبر محيطات الأرض مساحة؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "المحيط الأطلسي",
-   "المحيط الهندي",
-   "المحيط المتجمد الشمالي",
-   "المحيط الهادئ"
-  ],
-  "correct_option_index": 3,
-  "explanation": "المحيط الهادئ أكبر محيطات الأرض ويغطي نحو ثلث سطحها.",
-  "tags": [
-   "oceans_marine_life"
   ],
   "quality_score": 0.85,
   "times_shown": 0,
@@ -147985,33 +147712,6 @@
   "source": "curated_wave4"
  },
  {
-  "id": "geography-w4-139",
-  "category_id": "geography",
-  "sub_category": "arab_cities_landmarks",
-  "question_type": "multiple_choice",
-  "difficulty": "medium",
-  "question_text": "في أي مدينة مصرية يقع معبد الكرنك؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "أسوان",
-   "الجيزة",
-   "الأقصر",
-   "قنا"
-  ],
-  "correct_option_index": 2,
-  "explanation": "معبد الكرنك مجمع معابد فرعوني ضخم في الأقصر.",
-  "tags": [
-   "arab_cities_landmarks"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave4"
- },
- {
   "id": "geography-w4-140",
   "category_id": "geography",
   "sub_category": "arab_cities_landmarks",
@@ -162620,34 +162320,6 @@
   "source": "curated_wave4"
  },
  {
-  "id": "literature_proverbs-w4-085",
-  "category_id": "literature_proverbs",
-  "sub_category": "andalusian_poets",
-  "question_type": "multiple_choice",
-  "difficulty": "easy",
-  "question_text": "من مؤلف كتاب «الإحاطة في أخبار غرناطة»؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "لسان الدين بن الخطيب",
-   "ابن سعيد المغربي",
-   "أحمد بن محمد المقري",
-   "ابن الأبار القضاعي"
-  ],
-  "correct_option_index": 0,
-  "explanation": "الإحاطة من أشهر كتب لسان الدين بن الخطيب في تاريخ غرناطة وأعلامها.",
-  "tags": [
-   "literature",
-   "andalusian_poets"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave4"
- },
- {
   "id": "literature_proverbs-w4-086",
   "category_id": "literature_proverbs",
   "sub_category": "andalusian_poets",
@@ -165142,34 +164814,6 @@
   "source": "curated_wave4"
  },
  {
-  "id": "literature_proverbs-w4-176",
-  "category_id": "literature_proverbs",
-  "sub_category": "heritage_books",
-  "question_type": "multiple_choice",
-  "difficulty": "easy",
-  "question_text": "من مؤلف كتاب «الكتاب» في النحو؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "الخليل بن أحمد",
-   "الكسائي",
-   "الفراء",
-   "سيبويه"
-  ],
-  "correct_option_index": 3,
-  "explanation": "الكتاب لسيبويه أقدم كتب النحو العربي وأشهرها.",
-  "tags": [
-   "literature",
-   "heritage_books"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave4"
- },
- {
   "id": "literature_proverbs-w4-177",
   "category_id": "literature_proverbs",
   "sub_category": "heritage_books",
@@ -165631,34 +165275,6 @@
   ],
   "correct_option_index": 0,
   "explanation": "الاعتبار مذكرات أسامة بن منقذ عن حياته وحروب الصليبيين.",
-  "tags": [
-   "literature",
-   "heritage_books"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave4"
- },
- {
-  "id": "literature_proverbs-w4-194",
-  "category_id": "literature_proverbs",
-  "sub_category": "heritage_books",
-  "question_type": "multiple_choice",
-  "difficulty": "medium",
-  "question_text": "من مؤلف كتاب «حياة الحيوان الكبرى»؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "الجاحظ",
-   "الدميري",
-   "القزويني",
-   "ابن البيطار"
-  ],
-  "correct_option_index": 1,
-  "explanation": "حياة الحيوان الكبرى لكمال الدين الدميري موسوعة في الحيوان.",
   "tags": [
    "literature",
    "heritage_books"
@@ -167195,33 +166811,6 @@
   ],
   "correct_option_index": 3,
   "explanation": "تتكون صدفة السلحفاة من عظام مغطاة بصفائح قرنية وتتصل بهيكلها.",
-  "tags": [
-   "mammals_birds_reptiles"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave4"
- },
- {
-  "id": "science_tech-w4-029",
-  "category_id": "science_tech",
-  "sub_category": "mammals_birds_reptiles",
-  "question_type": "multiple_choice",
-  "difficulty": "easy",
-  "question_text": "ما اسم صغير الحصان؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "الحمل",
-   "الجدي",
-   "المهر",
-   "الشبل"
-  ],
-  "correct_option_index": 2,
-  "explanation": "يُسمى صغير الحصان مهرًا، وصغير الخروف حملًا.",
   "tags": [
    "mammals_birds_reptiles"
   ],
@@ -171359,33 +170948,6 @@
   ],
   "correct_option_index": 1,
   "explanation": "التسارع تغيّر في السرعة مقدارًا أو اتجاهًا، فيشمل التباطؤ وتغيّر الاتجاه.",
-  "tags": [
-   "physics_motion_energy_magnetism"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave4"
- },
- {
-  "id": "science_tech-w4-189",
-  "category_id": "science_tech",
-  "sub_category": "physics_motion_energy_magnetism",
-  "question_type": "multiple_choice",
-  "difficulty": "medium",
-  "question_text": "ما وحدة قياس القدرة في النظام الدولي؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "الجول",
-   "الأمبير",
-   "الواط",
-   "الهرتز"
-  ],
-  "correct_option_index": 2,
-  "explanation": "القدرة هي معدل بذل الشغل وتقاس بالواط أي جول في الثانية.",
   "tags": [
    "physics_motion_energy_magnetism"
   ],
@@ -179302,34 +178864,6 @@
   "source": "curated_wave5"
  },
  {
-  "id": "cinema_tv-w5-086",
-  "category_id": "cinema_tv",
-  "sub_category": "theatre_more",
-  "question_type": "multiple_choice",
-  "difficulty": "medium",
-  "question_text": "من كتب مسرحية «أهل الكهف»؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "معين بسيسو",
-   "وحيد حامد",
-   "توفيق الحكيم",
-   "سعد الدين وهبة"
-  ],
-  "correct_option_index": 2,
-  "explanation": "الإجابة الصحيحة هي «توفيق الحكيم».",
-  "tags": [
-   "theatre_more",
-   "cinema_tv"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave5"
- },
- {
   "id": "cinema_tv-w5-087",
   "category_id": "cinema_tv",
   "sub_category": "theatre_more",
@@ -179541,62 +179075,6 @@
   ],
   "correct_option_index": 3,
   "explanation": "الإجابة الصحيحة هي «سعد الدين وهبة».",
-  "tags": [
-   "theatre_more",
-   "cinema_tv"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave5"
- },
- {
-  "id": "cinema_tv-w5-096",
-  "category_id": "cinema_tv",
-  "sub_category": "theatre_more",
-  "question_type": "multiple_choice",
-  "difficulty": "hard",
-  "question_text": "من كتب مسرحية «في انتظار غودو»؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "صمويل بيكيت",
-   "جان بول سارتر",
-   "أوسكار وايلد",
-   "شيلر"
-  ],
-  "correct_option_index": 0,
-  "explanation": "الإجابة الصحيحة هي «صمويل بيكيت».",
-  "tags": [
-   "theatre_more",
-   "cinema_tv"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave5"
- },
- {
-  "id": "cinema_tv-w5-097",
-  "category_id": "cinema_tv",
-  "sub_category": "theatre_more",
-  "question_type": "multiple_choice",
-  "difficulty": "hard",
-  "question_text": "من كتب مسرحية «بيت الدمية»؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "راسين",
-   "هنريك إبسن",
-   "ويليام شكسبير",
-   "تنيسي ويليامز"
-  ],
-  "correct_option_index": 1,
-  "explanation": "الإجابة الصحيحة هي «هنريك إبسن».",
   "tags": [
    "theatre_more",
    "cinema_tv"
@@ -203097,33 +202575,6 @@
   "source": "curated_wave5"
  },
  {
-  "id": "history_civilization-w5-003",
-  "category_id": "history_civilization",
-  "sub_category": "ancient_world_sites_cities",
-  "question_type": "multiple_choice",
-  "difficulty": "easy",
-  "question_text": "في أي بلد يقع معبد أنغكور وات الضخم؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "تايلاند",
-   "فيتنام",
-   "كمبوديا",
-   "لاوس"
-  ],
-  "correct_option_index": 2,
-  "explanation": "أنغكور وات في كمبوديا من أكبر المجمعات الدينية الأثرية في العالم.",
-  "tags": [
-   "ancient_world_sites_cities"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave5"
- },
- {
   "id": "history_civilization-w5-004",
   "category_id": "history_civilization",
   "sub_category": "ancient_world_sites_cities",
@@ -212321,33 +211772,6 @@
   ],
   "correct_option_index": 2,
   "explanation": "أسست فاطمة الفهرية جامع القرويين بفاس من مال ورثته عن أبيها.",
-  "tags": [
-   "historic_mosques"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave5"
- },
- {
-  "id": "islamic_culture-w5-154",
-  "category_id": "islamic_culture",
-  "sub_category": "historic_mosques",
-  "question_type": "multiple_choice",
-  "difficulty": "easy",
-  "question_text": "في أي مدينة مغربية تقع مئذنة جامع الكتبية المشهورة؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "فاس",
-   "مراكش",
-   "الرباط",
-   "مكناس"
-  ],
-  "correct_option_index": 1,
-  "explanation": "جامع الكتبية ومئذنته المشهورة في مدينة مراكش بالمغرب.",
   "tags": [
    "historic_mosques"
   ],
@@ -225720,7 +225144,7 @@
    "خطأ"
   ],
   "correct_option_index": 1,
-  "explanation": "حقق المنتخب المجري أكبر فوز في تاريخ البطولة بهذه النتيجة.",
+  "explanation": "فازت المجر على السلفادور 10-1 لا 10-0، وهو أكبر فوز في تاريخ كأس العالم.",
   "tags": [
    "world-cup"
   ],
@@ -250534,33 +249958,6 @@
   "source": "curated_wave6"
  },
  {
-  "id": "history_civilization-w6-007",
-  "category_id": "history_civilization",
-  "sub_category": "prehistory_first_farmers",
-  "question_type": "multiple_choice",
-  "difficulty": "easy",
-  "question_text": "في أي سلسلة جبلية دُجّنت البطاطس أولًا؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "جبال الألب",
-   "جبال الأنديز",
-   "جبال الهيمالايا",
-   "جبال الأطلس"
-  ],
-  "correct_option_index": 1,
-  "explanation": "دجّن سكان الأنديز البطاطس قبل انتقالها إلى بقية العالم.",
-  "tags": [
-   "prehistory_first_farmers"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave6"
- },
- {
   "id": "history_civilization-w6-008",
   "category_id": "history_civilization",
   "sub_category": "prehistory_first_farmers",
@@ -258650,33 +258047,6 @@
   "source": "curated_wave6"
  },
  {
-  "id": "islamic_culture-w6-142",
-  "category_id": "islamic_culture",
-  "sub_category": "islamic_civilization_life",
-  "question_type": "multiple_choice",
-  "difficulty": "medium",
-  "question_text": "من مؤلف كتاب «كليلة ودمنة» في الأدب العربي؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "عبد الله بن المقفع",
-   "الجاحظ",
-   "ابن عبد ربه",
-   "أبو الفرج الأصفهاني"
-  ],
-  "correct_option_index": 0,
-  "explanation": "ترجم عبد الله بن المقفع كتاب كليلة ودمنة إلى العربية وصاغه بأسلوبه.",
-  "tags": [
-   "islamic_civilization_life"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave6"
- },
- {
   "id": "islamic_culture-w6-143",
   "category_id": "islamic_culture",
   "sub_category": "islamic_civilization_life",
@@ -259442,34 +258812,6 @@
   ],
   "correct_option_index": 3,
   "explanation": "فازت «واحة الغروب» لبهاء طاهر بأول دورة من الجائزة عام 2008.",
-  "tags": [
-   "literature",
-   "literary_prizes"
-  ],
-  "quality_score": 0.85,
-  "times_shown": 0,
-  "times_correct": 0,
-  "status": "active",
-  "source": "curated_wave6"
- },
- {
-  "id": "literature_proverbs-w6-004",
-  "category_id": "literature_proverbs",
-  "sub_category": "literary_prizes",
-  "question_type": "multiple_choice",
-  "difficulty": "medium",
-  "question_text": "من مؤلف رواية «ساق البامبو» الفائزة بالبوكر العربية عام 2013؟",
-  "clue_media_url": null,
-  "clue_asset_path": null,
-  "emoji_sequence": null,
-  "options": [
-   "سعود السنعوسي",
-   "عبده خال",
-   "أحمد سعداوي",
-   "ربيع جابر"
-  ],
-  "correct_option_index": 0,
-  "explanation": "فاز الكاتب الكويتي سعود السنعوسي بالجائزة عن «ساق البامبو» عام 2013.",
   "tags": [
    "literature",
    "literary_prizes"
